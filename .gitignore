@@ -1,0 +1,4 @@
+linked_list
+linked_list.exe
+tests/test_linked_list
+*.o
